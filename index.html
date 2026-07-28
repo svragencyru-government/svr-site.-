@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>СВР России — Официальный сайт</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0a1420;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            color: #e8edf4;
+            line-height: 1.6;
+        }
+
+        /* Шапка */
+        .header {
+            background: linear-gradient(145deg, #101e2f, #1a2e44);
+            padding: 40px 20px 20px 20px;
+            text-align: center;
+            border-bottom: 3px solid #f5d742;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+        }
+
+        .header .emblem {
+            width: 120px;
+            height: 120px;
+            margin: 0 auto 20px auto;
+            border-radius: 50%;
+            border: 4px solid #f5d742;
+            overflow: hidden;
+            background: #f5d742;
+            box-shadow: 0 0 30px rgba(245, 215, 66, 0.3);
+        }
+
+        .header .emblem img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #f5d742;
+            text-shadow: 0 0 20px rgba(245, 215, 66, 0.2);
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #b0c4de;
+            letter-spacing: 2px;
+            margin-top: 6px;
+        }
+
+        /* Навигация */
+        .nav {
+            background: #101e2f;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            padding: 14px 20px;
+            border-bottom: 1px solid #2a4058;
+        }
+
+        .nav a {
+            color: #b0c4de;
+            text-decoration: none;
+            font-size: 16px;
+            letter-spacing: 1px;
+            padding: 6px 18px;
+            border-radius: 30px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            background: #f5d742;
+            color: #0a1420;
+            box-shadow: 0 0 20px rgba(245, 215, 66, 0.3);
+        }
+
+        /* Основной контейнер */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* Секции */
+        .section {
+            background: rgba(20, 34, 50, 0.7);
+            backdrop-filter: blur(4px);
+            border-radius: 24px;
+            padding: 30px 30px 40px 30px;
+            margin-bottom: 30px;
+            border-left: 4px solid #f5d742;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+        }
+
+        .section h2 {
+            font-size: 26px;
+            color: #f5d742;
+            border-bottom: 2px solid #2a4058;
+            padding-bottom: 12px;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        .section p {
+            font-size: 18px;
+            margin-bottom: 16px;
+            color: #d0dcec;
+        }
+
+        .section ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .section ul li {
+            padding: 10px 0 10px 36px;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="%23f5d742" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>') left center no-repeat;
+            background-size: 20px;
+            border-bottom: 1px solid #1a2e44;
+            color: #d0dcec;
+            font-size: 17px;
+        }
+
+        .section ul li:last-child {
+            border-bottom: none;
+        }
+
+        .quote {
+            font-style: italic;
+            font-size: 22px;
+            color: #f5d742;
+            text-align: center;
+            padding: 20px 30px;
+            background: rgba(245, 215, 66, 0.05);
+            border-radius: 16px;
+            border: 1px solid #2a4058;
+            margin: 20px 0;
+        }
+
+        .quote::before {
+            content: '\201C';
+            font-size: 40px;
+            color: #f5d742;
+            margin-right: 8px;
+        }
+
+        .quote::after {
+            content: '\201D';
+            font-size: 40px;
+            color: #f5d742;
+            margin-left: 8px;
+        }
+
+        /* Контакты */
+        .contacts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .contacts .card {
+            background: #101e2f;
+            padding: 16px 24px;
+            border-radius: 40px;
+            border: 1px solid #2a4058;
+            font-size: 16px;
+            color: #b0c4de;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .contacts .card a {
+            color: #f5d742;
+            text-decoration: none;
+            font-weight: bold;
+            word-break: break-all;
+        }
+
+        .contacts .card a:hover {
+            text-decoration: underline;
+        }
+
+        /* Футер */
+        .footer {
+            background: #101e2f;
+            text-align: center;
+            padding: 30px 20px;
+            border-top: 2px solid #2a4058;
+            font-size: 14px;
+            color: #5a7a8a;
+            letter-spacing: 1px;
+        }
+
+        .footer .micro {
+            font-size: 10px;
+            opacity: 0.4;
+            margin-top: 8px;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* Адаптив */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 22px;
+                letter-spacing: 2px;
+            }
+            .section h2 {
+                font-size: 20px;
+            }
+            .section p {
+                font-size: 16px;
+            }
+            .quote {
+                font-size: 18px;
+                padding: 16px;
+            }
+            .contacts .card {
+                font-size: 14px;
+                padding: 12px 18px;
+                width: 100%;
+                justify-content: center;
+            }
+            .nav a {
+                font-size: 14px;
+                padding: 4px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ШАПКА -->
+    <div class="header">
+        <div class="emblem">
+            <img src="https://i.ibb.co/0pbnm20W/Emblem-of-the-Foreign-Intelligence-Service-of-Russia-svg.png" alt="Герб СВР РФ">
+        </div>
+        <h1>Служба внешней разведки</h1>
+        <p>Российской Федерации</p>
+    </div>
+
+    <!-- НАВИГАЦИЯ -->
+    <div class="nav">
+        <a href="#about">О нас</a>
+        <a href="#history">История</a>
+        <a href="#missions">Задачи</a>
+        <a href="#quote">Цитата</a>
+        <a href="#contacts">Контакты</a>
+    </div>
+
+    <!-- ОСНОВНОЙ КОНТЕНТ -->
+    <div class="container">
+
+        <!-- Секция: О нас -->
+        <div class="section" id="about">
+            <h2>🛡️ О Службе</h2>
+            <p>
+                <strong>Служба внешней разведки Российской Федерации (СВР России)</strong> — федеральный орган исполнительной власти,
+                осуществляющий разведывательную деятельность в целях защиты безопасности и национальных интересов России.
+            </p>
+            <p>
+                СВР добывает, обрабатывает и анализирует информацию о реальных и потенциальных угрозах, обеспечивая руководство
+                страны достоверными и своевременными данными.
+            </p>
+        </div>
+
+        <!-- Секция: История -->
+        <div class="section" id="history">
+            <h2>📜 Основание</h2>
+            <p>
+                <strong>Дата основания:</strong> 18 декабря 1991 года.
+            </p>
+            <p>
+                Правопреемник Первого главного управления КГБ СССР. С момента создания СВР остаётся ключевым элементом системы
+                обеспечения национальной безопасности, действуя на основе законов Российской Федерации.
+            </p>
+        </div>
+
+        <!-- Секция: Задачи -->
+        <div class="section" id="missions">
+            <h2>🎯 Основные задачи</h2>
+            <ul>
+                <li>Добыча стратегической и оперативной разведывательной информации</li>
+                <li>Защита национальных интересов России на международной арене</li>
+                <li>Противодействие терроризму, экстремизму и транснациональным угрозам</li>
+                <li>Информационно-аналитическая поддержка органов государственной власти</li>
+                <li>Обеспечение технологического и экономического суверенитета</li>
+            </ul>
+        </div>
+
+        <!-- Секция: Цитата -->
+        <div class="section" id="quote">
+            <h2>✒️ Цитата</h2>
+            <div class="quote">
+                Разведка — это не только глаза и уши страны, но и её интеллектуальный щит.
+            </div>
+            <p style="text-align: right; color: #b0c4de; font-size: 16px; margin-top: 10px;">
+                — Из наставлений СВР России
+            </p>
+        </div>
+
+        <!-- Секция: Контакты -->
+        <div class="section" id="contacts">
+            <h2>📬 Связь с нами</h2>
+            <p style="margin-bottom: 10px;">
+                Официальный канал СВР. Все обращения рассматриваются в установленном порядке.
+            </p>
+            <div class="contacts">
+                <div class="card">
+                    📧 <a href="mailto:svr.agency.ru@gmail.com">svr.agency.ru@gmail.com</a>
+                </div>
+                <div class="card">
+                    🌐 <a href="https://svragencyru-government.github.io/Svr-official.-/" target="_blank">svragencyru-government.github.io</a>
+                </div>
+                <div class="card">
+                    🇷🇺 СВР • Россия • Безопасность
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- ФУТЕР -->
+    <div class="footer">
+        <div>© 2026 Служба внешней разведки Российской Федерации</div>
+        <div class="micro">Официальный информационный ресурс • Все права защищены • 18+</div>
+    </div>
+
+</body>
+</html>
